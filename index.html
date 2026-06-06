@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Raghav Portfolio</title>
+
+    <!-- Browser Tab Logo -->
+	<a href="Raghav1.jpg.png" target="_blank">
+	<link rel="icon" type="image/png" href="logo.png"></a>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- Loader -->
+    <div class="loader"></div>
+
+    <!-- Website Logo -->
+    <img src="logo.png" alt="My Logo" class="logo">
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skill">Skill</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+
+        <button id="themeBtn" onclick="togglemode()">🌙</button>
+    </div>
+<marquee>🔥Welcome To My Portfolio Website🔥</marquee>
+<section id="home">
+<h1>Hello, I am Raghav</h1>
+
+<h2 class="typing">
+I Am A Web Developer
+</h2>
+
+<p class="intro" style="color:red;">
+This is my first Website
+</p>
+<h2>My Photo</h2>
+<a href="Raghav1.jpg.png" target="_blank">
+    <img src="Raghav1.jpg.png" width="200">
+</a>
+
+<a href="Raghav2.jpg.png" target="_blank">
+    <img src="Raghav2.jpg.png" width="200">
+</a>
+
+<a href="Raghav3.jpg.png" target="_blank">
+    <img src="Raghav3.jpg.png" width="200">
+</a>
+
+<a href="Raghav4.jpg.png" target="_blank">
+    <img src="Raghav4.jpg.png" width="200">
+</a>
+
+<a href="Raghav5.jpg.png" target="_blank">
+    <img src="Raghav5.jpg.png" width="200">
+</a>
+
+<a href="Raghav6.jpg.png" target="_blank">
+    <img src="Raghav6.jpg.png" width="200">
+</a>
+
+<a href="Raghav7.png" target="_blank">
+    <img src="Raghav7.png" width="200">
+</a>
+
+<a href="Raghav8.png" target="_blank">
+    <img src="Raghav8.png" width="200">
+</a>
+<h2>About ME</h2>
+<p>
+Hello! MY name is Raghav.
+I am learning HTML and CSS.
+This is my personal portfolio Website.
+I love coding and technology.
+</p>
+</section>
+<section id="skill">
+<div style="height:100px;"></div>
+<h2>My Skill</h2>
+<p>HTML-40%</p>
+<div class="skill">
+<div class="html"></div>
+</div>
+<p>CSS-25%</p>
+<div class="skill">
+<div class="css"></div>
+</div>
+<p class="web-design-text">WEB Design-20%</p>
+<div class="skill">
+<div class="Web-Design"></div>
+</div>
+</section>
+<section id="education">
+<h2> Education</h2>
+<div class="card">
+<h3>School</h3>
+<p>VINYAAS PUBLIC SCHOOL</p>
+<p>Class:8th</p>
+</div>
+</section>
+<section id="achievement">
+<h2>Achievement</h2>
+<ul>
+<li>Created My First Portfolio Website</li>
+<li>learned HTML & CSS</li>
+<li>Started JavaScript</li>
+</ul>
+</section>
+<section id="projects">
+<div style="height:100px;"></div>
+<h2>My Projects</h2>
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>My first Personal Website Projects</p>
+</div>
+<div class="card">
+<h3>Photo Gallery</h3>
+<p>A gallery  Website using HTML and CSS</p>
+<p>Coming soon</p>
+</div>
+<div class="card">
+<h3>Calculator</h3>
+<p> A Calculator using HTML CSS JavaScript</p>
+</div>
+</section>
+<h2>Current Time</h2>
+
+<h3 id="time"></h3>
+
+<section id="contact">
+<div style="height:100px;"></div>
+<h2>Contact Me</h2>
+
+<p>Phone: 9838714875</p>
+
+<p>Email: raghavtrivedi088@gmail.com</p>
+
+<a href="mailto:raghavtrivedi088@gmail.com">
+<button>Follow Me</button>
+</a>
+
+</section>
+
+<h2>Send Message</h2>
+
+<input type="text" placeholder="Raghav">
+
+<br><br>
+
+<input type="email" placeholder="raghavtrivedi088@gmail.com">
+
+<br><br>
+
+<textarea placeholder="I want to make my Future best"></textarea>
+
+<br><br>
+
+<button>Send</button>
+<hr>
+
+<button id="topBtn"
+onclick="window.scrollTo({top:0, behavior:'smooth'})">
+⬆TOP</button>
+</a>
+<hr>
+<footer>
+
+<p>&copy;2026 Raghav Website</p>
+
+</footer>
+
+<!-- JavaScript -->
+
+
+<p>Made by Raghav</p>
+<h3>
+    Thanks For Visiting My Website
+    <span style="color:red;">♥</span>
+</h3>
+<div id="visitor-count">
+Visitor: <span id="count">Loading...</span>
+</div>
+<script>
+fetch("https://api.countapi.xyz/hit/raghavportfolio2026/visits")
+.then(response => response.json())
+.then(data=>{
+document.getElementById("count").innerHTML= data.value;
+});
+// Time
+setInterval(function () {
+    document.getElementById("time").innerHTML =
+    new Date().toLocaleTimeString();
+}, 1000);
+
+
+// Welcome Popup
+alert("🌟Welcome To My Portfolio Website🌟");
+
+// Dark Mode
+function togglemode() {
+    document.body.classList.toggle("dark-mode");
+
+    let btn = document.getElementById("themeBtn");
+
+    if (document.body.classList.contains("dark-mode")) {
+        btn.innerHTML = "☀️";
+    } else {
+        btn.innerHTML = "🌙";
+    }
+}
+</script>
+</body>
+</html>
